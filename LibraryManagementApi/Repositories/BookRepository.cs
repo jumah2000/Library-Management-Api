@@ -49,7 +49,6 @@ public class BookRepository : IBookRepository
 
         var book = new Book()
         {
-            Id = Random.Shared.Next(100, 999),
             Title = createBookDto.Title,
             Author = createBookDto.Author,
             Category = createBookDto.Category,
